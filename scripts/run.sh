@@ -1,3 +1,5 @@
+#!/usr/bin/env bash
+
 # Stop the script if any command fails
 set -e
 
