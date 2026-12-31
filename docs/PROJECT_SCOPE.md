@@ -8,7 +8,7 @@
   - Aurélien Juvin (@aureljvn) : données Yahoo, dashboard
   - Gabin Poyet Poullet (@gabinpp3108) : structure, alignement des dates, interactions
 - Dépôt : https://github.com/sawee4/python-git-linux-projet-final-wikibidou-IF1-GR6
-- Date : 27/12/2026. Statut : en attente de validation par l'instructeur
+- Date : 27/12/2026. Statut : validé par l'instructeur
 
 ## Question financière
 Sur un an, Nvidia (technologie) et JPMorgan (banque) ont-ils fait mieux que le S&P 500 ?
