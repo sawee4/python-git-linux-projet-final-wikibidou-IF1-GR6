@@ -1,4 +1,3 @@
-
 import pandas as pd
 import pytest
 
@@ -56,8 +55,7 @@ def test_align_series_reports_removed_dates():
 def test_align_series_rejects_duplicate_dates():
     data = pd.DataFrame(
         {
-            "date": ["2026-01-01", "2026-01-01", "2026-01-01",
-                     "2026-01-01"],
+            "date": ["2026-01-01", "2026-01-01", "2026-01-01", "2026-01-01"],
             "ticker": ["^GSPC", "NVDA", "NVDA", "JPM"],
             "close": [100, 200, 201, 300],
         }
