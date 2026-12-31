@@ -97,7 +97,7 @@ def build_layout():
     )
 
 
-app = Dash(__name__)
+app = Dash(__name__, suppress_callback_exceptions=True)
 app.layout = build_layout
 
 if __name__ == "__main__":
