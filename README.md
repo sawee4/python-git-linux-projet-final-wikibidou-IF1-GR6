@@ -4,7 +4,7 @@ Sur un an, Nvidia et JPMorgan ont-ils fait mieux que le S&P 500 ?
 
 MarketPulse est une application Python et Dash qui compare deux actions à leur indice de référence.
 
-> Projet en cours : les données, les calculs et le dashboard sont ajoutés progressivement par Pull Request.
+Le dashboard affiche les performances, les écarts avec l'indice et un graphique base 100, sur 1, 3, 6 ou 12 mois.
 
 ## Instruments
 
@@ -16,7 +16,7 @@ MarketPulse est une application Python et Dash qui compare deux actions à leur 
 
 ## Lancer le projet
 
-Prérequis : Linux, Git et Python 3.12, avec le module `venv`.
+Prérequis : Linux, Git et Python 3.12 ou plus récent (testé avec 3.12 et 3.14), avec le module `venv`.
 
 ```bash
 git clone https://github.com/sawee4/python-git-linux-projet-final-wikibidou-IF1-GR6.git
