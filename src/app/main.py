@@ -101,4 +101,4 @@ app = Dash(__name__, suppress_callback_exceptions=True)
 app.layout = build_layout
 
 if __name__ == "__main__":
-    app.run(debug=True)
+    app.run()
